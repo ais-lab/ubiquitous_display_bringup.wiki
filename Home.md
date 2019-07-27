@@ -18,4 +18,4 @@ Welcome to the ubiquitous_display_bringup wiki!
 - [dynamixel_motor](https://github.com/arebgun/dynamixel_motor.git)
 - [dynamixel_joint_state_publisher](https://github.com/RobotRose/dynamixel_joint_state_publisher)
 
-> ROS Melodic + GAZEBO 9 環境で使用する場合は ***develop_melodic*** にブランチを切り替えて使用してください
+> ROS Melodic + GAZEBO 9 環境で使用する場合は *`develop_melodic`* にブランチを切り替えて使用してください
